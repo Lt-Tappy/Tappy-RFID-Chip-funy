@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head><title>This link is from a chip in my hand, give me money.</title></head>
+<body style="font-family:sans-serif;text-align:center;padding-top:40vh">
+<h1 id="msg">Please</h1>
+<script>
+  const min = 1, max = 10;
+  const amount = Math.floor(Math.random() * (max - min + 1)) + min;
+  const user = "AlexanderTapscott";
+  document.getElementById("msg").textContent = "You owe $" + amount + " 🎰";
+  setTimeout(() => {
+    window.location = `https://paypal.me/${user}/${amount}`;
+  }, 1500);
+</script>
+</body>
+</html>
